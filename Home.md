@@ -45,7 +45,7 @@ Vector is a one-dimensional array. Vector can be declared using several ways:
 #(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1)
 ```
 
-* As a vector of a same any applicable value:
+* As a vector of a any applicable same value:
 ```scheme
 > (fill (vector 17) -33)
 #(-33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33)
