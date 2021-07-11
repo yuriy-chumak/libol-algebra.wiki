@@ -57,7 +57,7 @@ Matrices
 
 A matrix is a rectangular array of numbers or a vector of a vectors in other words.
 
-Vector can be declared using several ways:
+Matrix can be declared using several ways:
 * by it's values which can be any applicable number:
 ```scheme
 > [[1 2 3]
