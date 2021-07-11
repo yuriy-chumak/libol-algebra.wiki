@@ -22,8 +22,8 @@ The original v/m/t remain unchanged.
 Initializes provided vector/matrix/tensor with zeros. The original v/m/t will change!
 
 ```scheme
-> (define m [1 2 3] [4 5 6])
-;; Defined m
+> (define m [1 2 3]
+            [4 5 6])
 > (print m)
 #(4 5 6)
 > (zeros! m)
@@ -60,6 +60,20 @@ Fills a vector/matrix/tensor with `n`. `n` should be a value (0, 1, 777, but not
 The original v/m/t will change!
 
 ```scheme
-> (fill [1 2 3] 7)
-#(7 7 7)
+> (define m [[[1 2][3 4]]
+             [[5 6][7 8]]
+             [[9 5][3 3]]
+             [[0 2][9 9]]])
+> (print m)
+#(#(#(1 2) #(3 4)) #(#(5 6) #(7 8)) #(#(9 5) #(3 3)) #(#(0 2) #(9 9)))
+
+> (fill m 777)
+#(#(#(777 777) #(777 777)) #(#(777 777) #(777 777)) #(#(777 777) #(777 777)) #(#(777 777) #(777 777)))
+> (print m)
+#(#(#(1 2) #(3 4)) #(#(5 6) #(7 8)) #(#(9 5) #(3 3)) #(#(0 2) #(9 9)))
+
+> (fill! m 42)
+#(#(#(42 42) #(42 42)) #(#(42 42) #(42 42)) #(#(42 42) #(42 42)) #(#(42 42) #(42 42)))
+> (print m)
+#(#(#(42 42) #(42 42)) #(#(42 42) #(42 42)) #(#(42 42) #(42 42)) #(#(42 42) #(42 42)))
 ```
