@@ -1,11 +1,12 @@
 Basic definitions
 =================
-
-Vectors
--------
 ```
 (import (otus algebra))
 ```
+
+
+Vectors
+-------
 
 Vector is a one-dimensional array. Vector can be declared using several ways:
 
@@ -45,9 +46,70 @@ Vector is a one-dimensional array. Vector can be declared using several ways:
 #(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1)
 ```
 
-* As a vector of a any applicable same value:
+* As a vector of an any applicable same value:
 ```scheme
 > (fill (vector 17) -33)
 #(-33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33)
 ```
 
+Matrices
+--------
+
+A matrix is a rectangular array of numbers or a vector of a vectors in other words.
+
+Vector can be declared using several ways:
+* by it's values which can be any applicable number:
+```scheme
+> [[1 2 3]
+   [4 5 6]
+   [7 8 9]]
+#(#(1 2 3) #(4 5 6) #(7 8 9))
+```
+
+* As a copy of existing matrix:
+```scheme
+> (define v [[1 2 3][4 5 6][7 8 9]])
+> (print v)
+#(#(1 2 3) #(4 5 6) #(7 8 9))
+> (copy v)
+#(#(1 2 3) #(4 5 6) #(7 8 9))
+```
+
+* As a matrix of N same vectors.
+```scheme
+> (matrix [1 2 3] 4)
+#(#(1 2 3) #(1 2 3) #(1 2 3) #(1 2 3))
+```
+
+* As an uninializied matrix of rows*columns elements.
+```scheme
+> (matrix 3 4)
+#(#(0 0 0 0) #(0 0 0 0) #(0 0 0 0))
+```
+
+* As a matrix of `0`s:
+```scheme
+> (zeros 3 7)
+#(#(0 0 0 0 0 0 0) #(0 0 0 0 0 0 0) #(0 0 0 0 0 0 0))
+```
+
+* As a matrix of `1`s:
+```scheme
+> (ones 1 3)
+#(#(1 1 1))
+```
+
+* As a matrix of an any applicable same value:
+```scheme
+> (fill (matrix 2 3) -1)
+#(#(-1 -1 -1) #(-1 -1 -1))
+```
+
+* As a matrix with zeros (ones) with same shape of other matrix:
+```scheme
+> (define m (matrix 2 5))
+> (print m)
+#(#(0 0 0 0 0) #(0 0 0 0 0))
+> (ones m)
+#(#(1 1 1 1 1) #(1 1 1 1 1))
+```
