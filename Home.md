@@ -4,6 +4,8 @@ Basic definitions
 (import (otus algebra))
 ```
 
+Warning: Otus Lisp is a functional language, so use impure functions (that contains "!" sign in the name) only if you really need to. In any case, the use of impure functions is very limited.
+
 
 Vectors
 -------
