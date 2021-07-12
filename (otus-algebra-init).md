@@ -45,14 +45,19 @@ Same as `zeros!`, but with 1.
 
 (fill v n)
 ----------
-Makes a copy of vector/matrix/tensor filled with `n`. `n` should be a value (0, 1, 777, but not a 3/7 or 2+4i).
+Makes a copy of vector/matrix/tensor filled with `n`. `n` should be a number (0, 1, 777, 3/7 or 2+4i, etc.) or a no-arguments function.
 The original v/m/t remain unchanged.
 
 ```scheme
 > (fill [1 2 3] 7)
 #(7 7 7)
-```
 
+> (import (otus random!))
+> (fill
+   [[3 4] [5 7]]
+   (lambda () (rand! 144)))
+#(#(42 23) #(79 55))
+```
 
 (fill! v n)
 -----------
