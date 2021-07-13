@@ -3,9 +3,9 @@ Recursive Map
 
 `(rmap f v1 ... vN)`
 
-Vectors/matrices/tensors `v1` .. `vN` must have a same shape.
+Vectors/matrices/tensors `v1` .. `vN` must have same shapes.
 
-Function `f` must handle N arguments. The result of `f` combines into new v/m/t same shape as source.
+Function `f` must handle N arguments. The result of `f` combined into new v/m/t with same shape as source(s).
 
 Examples
 --------
