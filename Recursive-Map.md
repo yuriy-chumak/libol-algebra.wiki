@@ -61,3 +61,18 @@ Maximal element between four matrices
 #(#(4 3) #(5 7))
 ```
 
+Custom logic
+------------
+```scheme
+> (rmap (lambda (a b c)
+           (cond
+              ((> a b)
+                 b)
+              ((< a b)
+                 a)
+              (else c)))
+   [[1 2] [3 4]]
+   [[4 2] [2 1]]
+   [[1 7] [5 7]] )
+#(#(1 7) #(2 1))
+```
