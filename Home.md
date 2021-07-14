@@ -18,4 +18,6 @@ Arrays containing only *inexact* numbers are a special case and (will) have a ve
 TOC
 ===
 
-* [Creation](Creation).
+* [Creation](Creation)
+* [Basic properties](Basic properties)
+
