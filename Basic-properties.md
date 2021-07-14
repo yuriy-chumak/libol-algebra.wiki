@@ -19,5 +19,4 @@ The number of dimensions can be retrieved using lisp built-in function *length*.
 ```
 
 ---
-[Creation](Creation)
---------------------
+Next: [Creation](Creation)
