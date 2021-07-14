@@ -1,15 +1,17 @@
 Recursive Map
 =============
-
 `(rmap f v1 ... vN)`
 
-Vectors/matrices/tensors `v1` .. `vN` must have same shapes.
+Basic math primitive to process a set of arrays. All arrays must have same shapes.
 
-Function `f` must handle N arguments. The result of `f` combined into new v/m/t with same shape as source(s).
+Function `f` must handle N arguments.
 
 ```
 > (import (otus algebra))
 ```
+
+Usage examples
+==============
 
 Negate vector/matrix/tensor
 ---------------------------
