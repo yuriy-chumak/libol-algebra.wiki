@@ -47,6 +47,14 @@ A Vector can be declared:
 #(-33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33 -33)
 ```
 
+* as a vector of a dynamically computed values
+```
+> (Fill (Vector 17) (lambda () (rand! 123)))
+#(110 8 119 79 8 75 111 93 87 15 63 122 87 46 110 74 94)
+> (Fill (Vector 17) (lambda () (inexact (/ (rand! 100000) 1000))))
+#(30.9909999 31.26 0.384 4.85299999 6.53 18.5719999 15.7949999 18.1829999 16.8689999 11.797 8.814 28.001 30.69 10.473 32.006 5.157 30.3659999)
+```
+
 Matrices
 --------
 
@@ -101,10 +109,12 @@ A Matrix can be declared:
 #(#(1 1 1 1 1) #(1 1 1 1 1))
 ```
 
-* as a matrix of any applicable repeating value
+* as a matrix of any applicable repeating value or a dynamically computed values
 ```scheme
 > (Fill (Matrix 2 3) -1)
 #(#(-1 -1 -1) #(-1 -1 -1))
+> (Fill (Matrix 2 3) (lambda () (rand! 100)))
+#(#(46 15 63) #(70 1 69))
 ```
 
 Tensors
@@ -137,8 +147,10 @@ A Tensor can be declared:
 #(#(#(#(1 1) #(1 1)) #(#(1 1) #(1 1)) #(#(1 1) #(1 1))) #(#(#(1 1) #(1 1)) #(#(1 1) #(1 1)) #(#(1 1) #(1 1))))
 ```
 
-* as a tensor of any applicable repeating value
+* as a tensor of any applicable repeating value or a dynamically computed values
 ```scheme
 > (Fill (Tensor 2 3 2) -1)
 #(#(#(-1 -1) #(-1 -1) #(-1 -1)) #(#(-1 -1) #(-1 -1) #(-1 -1)))
+> (Fill (Tensor 2 3 2) (lambda () (rand! 2)))
+#(#(#(1 1) #(1 0) #(1 1)) #(#(0 1) #(1 0) #(1 1)))
 ```
