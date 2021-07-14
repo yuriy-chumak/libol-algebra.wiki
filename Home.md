@@ -9,7 +9,9 @@ Warning: Otus Lisp is a functional language, so the use of impure functions (tha
 Arrays
 ------
 
-An array is the homogeneous multidimensional table of elements. Each array element that is not a subarray can be either a number (*real*, *integer*, *rational*, *complex*, or *inexact*) or a boolean constant (*#true* or *#false*). Every number can be a bigint (transparently to the user), and the count of digits in such numbers is limited only by amount of available computer memory.
+An array is the homogeneous multidimensional table of elements.
+
+Each array element that is not a subarray can be either a number (*real*, *integer*, *rational*, *complex*, or *inexact*) or a boolean constant (*#true* or *#false*). Every number can be a bigint (transparently to the user) or a special number (NaN, +Inf and -Inf), and the count of digits in such numbers is limited only by amount of available computer memory.
 
 The one-dimensional array is named `Vector` (not to be confused with the native lisp type `vector`). The two-dimensional is named `Matrix`. Three- and more-dimensional - `Tensor`.
 
