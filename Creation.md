@@ -1,9 +1,11 @@
 Vectors
 -------
 
-Vector is a one-dimensional array. Vector can be declared using several ways:
+Vector is a one-dimensional array.
 
-* by it's values which can be any applicable number:
+A Vector can be declared:
+
+* using native lisp syntax, and it's values can be any applicable number or boolean value
 ```scheme
 > [1 2 3 4 5]
 #(1 2 3 4 5)
