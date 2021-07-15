@@ -21,5 +21,6 @@ TOC
 ===
 
 * [Creation](Creation)
+* [Referencing](Referencing)
 * [Basic properties](Basic-properties)
 
