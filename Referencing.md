@@ -20,3 +20,8 @@ If no element available Ref returns #false.
 > (Ref m 1234 122)
 #false
 ```
+
+```scheme
+> (Ref m 2)
+#(5 6 7 8)
+```
