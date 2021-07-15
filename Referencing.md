@@ -8,7 +8,7 @@ If no element available Ref returns #false.
 
 ```scheme
 > (define m (Matrix [1 2 3 4]
-                   [5 6 7 8]))
+                    [5 6 7 8]))
 > (Ref m 1 1)
 1
 > (Ref m 2 2)
