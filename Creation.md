@@ -49,9 +49,13 @@ A Vector can be declared:
 
 * as a vector of a dynamically computed values
 ```
-> (Fill (Vector 17) (lambda () (rand! 123)))
+> (Fill (Vector 17)
+     (lambda ()
+        (rand! 123)))
 #(110 8 119 79 8 75 111 93 87 15 63 122 87 46 110 74 94)
-> (Fill (Vector 17) (lambda () (inexact (/ (rand! 100000) 1000))))
+> (Fill (Vector 17)
+     (lambda ()
+        (inexact (/ (rand! 100000) 1000))))
 #(30.9909999 31.26 0.384 4.85299999 6.53 18.5719999 15.7949999 18.1829999 16.8689999 11.797 8.814 28.001 30.69 10.473 32.006 5.157 30.3659999)
 ```
 
@@ -85,7 +89,7 @@ A Matrix can be declared:
 #(#(1 2 3) #(1 2 3) #(1 2 3) #(1 2 3))
 ```
 
-* as an uninializied matrix of N(rows) * M(columns) elements (it's not guaranteed that the vector will be initialized with zeros, it can be a #false constants for example)
+* as an uninializied matrix of N(rows) * M(columns) elements (it's not guaranteed that the matrix will be initialized with zeros, it can be a #false constants for example)
 ```scheme
 > (Matrix 3 4)
 #(#(0 0 0 0) #(0 0 0 0) #(0 0 0 0))
@@ -113,7 +117,9 @@ A Matrix can be declared:
 ```scheme
 > (Fill (Matrix 2 3) -1)
 #(#(-1 -1 -1) #(-1 -1 -1))
-> (Fill (Matrix 2 3) (lambda () (rand! 100)))
+> (Fill (Matrix 2 3)
+     (lambda ()
+        (rand! 100)))
 #(#(46 15 63) #(70 1 69))
 ```
 
@@ -133,7 +139,7 @@ A Tensor can be declared:
 (2 3 3)
 ```
 
-* as an uninializied tensor of N1*N1*...*Nn elements (it's not guaranteed that the vector will be initialized with zeros, it can be a #false constants for example)
+* as an uninializied tensor of N1*N2*...*Nn elements (it's not guaranteed that the tensor will be initialized with zeros, it can be a #false constants for example)
 ```scheme
 > (Tensor 2 3 2 2)
 #(#(#(#(0 0) #(0 0)) #(#(0 0) #(0 0)) #(#(0 0) #(0 0))) #(#(#(0 0) #(0 0)) #(#(0 0) #(0 0)) #(#(0 0) #(0 0))))
@@ -151,6 +157,8 @@ A Tensor can be declared:
 ```scheme
 > (Fill (Tensor 2 3 2) -1)
 #(#(#(-1 -1) #(-1 -1) #(-1 -1)) #(#(-1 -1) #(-1 -1) #(-1 -1)))
-> (Fill (Tensor 2 3 2) (lambda () (rand! 2)))
+> (Fill (Tensor 2 3 2)
+     (lambda ()
+        (rand! 2)))
 #(#(#(1 1) #(1 0) #(1 1)) #(#(0 1) #(1 0) #(1 1)))
 ```
